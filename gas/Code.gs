@@ -3,7 +3,8 @@
  * 申込フォーム(site/index.html)から送られた内容を、このスプレッドシートの「申込」シートに1行ずつ追記します。
  *
  * 設置手順:
- *  1. 申込を集めるGoogleスプレッドシートを開く → 拡張機能 → Apps Script
+ *  1. 申込用スプレッドシート「【参加申込】愛知県 壮行会 アトツギ甲子園プレピッチ大会（2027.1.18）」を開く → 拡張機能 → Apps Script
+ *     https://docs.google.com/spreadsheets/d/1ZYw4GicKImdAvZR7zH6w5ti5fX6GhLG3N0AkDlnKeto/edit
  *  2. このファイルの内容を貼り付けて保存
  *  3. デプロイ → 新しいデプロイ → 種類「ウェブアプリ」
  *     実行ユーザー: 自分 / アクセスできるユーザー: 全員
@@ -41,7 +42,7 @@ function doGet() { return out_({ ok: true, service: 'sokokai-entry' }); }
 function sheet_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   let sh = ss.getSheetByName(SHEET_NAME);
-  if (!sh) { sh = ss.insertSheet(SHEET_NAME); }
+  if (!sh) { sh = ss.getSheets()[0]; sh.setName(SHEET_NAME); }  // 最初のシートを「申込」として使う
   if (sh.getLastRow() === 0) { sh.appendRow(HEADERS); sh.setFrozenRows(1); }
   return sh;
 }

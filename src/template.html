@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>愛知県 壮行会 アトツギ甲子園プレピッチ大会</title>
+<meta name="description" content="2027年1月18日(月)19:00〜 デロイト トーマツ名古屋事務所にて。アトツギ甲子園 中部ブロック大会に挑む愛知のアトツギが、本番と同じ4分ピッチを披露する壮行会です。参加無料。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 凛とした壮行の場。墨の明朝と、熱を帯びた色の光。
+   IDEA: 告知ポスター（チラシ）がそのまま一枚の長い掲示物になる。
+   PICTURE: 紙の上ににじむ赤・橙・青の光球と、縦書きの決意の一文。
+   COLOUR/TYPE: 生成りの紙 #f5f0e8、墨 #1a1714、朱 #f0452e・橙 #f7a823・空 #8ccaf6。Shippori Mincho B1 + Noto Serif JP。
+   LAYOUT: ポスター型ヒーロー → 目的 → 概要 → 本番への道 → 愛知のアトツギ → 申込フォーム。 */
+:root{color-scheme:light dark;--bg:light-dark(#f5f0e8,#15120f);--ink:light-dark(#1a1714,#f1ebe1);--sub:light-dark(#5b534a,#b9afa2);--line:light-dark(#1a171433,#f1ebe133);--card:light-dark(#fffdf9cc,#221d18cc);--red:#f0452e;--org:#f7a823;--sky:#8ccaf6;--glow:light-dark(.9,.55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.min{font-family:"Shippori Mincho B1","Noto Serif JP",serif;font-weight:800}
+h2{font-size:clamp(28px,4.4vw,44px);line-height:1.2;margin:0 0 .6em;text-wrap:balance}
+.band{position:relative;padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.wrap{max-width:1120px;margin:0 auto;position:relative}
+.lead{color:var(--sub);max-width:40em;margin:0 0 2em}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,18px);max-width:none;overflow-x:auto}
+nav b{font-family:"Shippori Mincho B1",serif;white-space:nowrap;margin-right:auto}
+nav a{white-space:nowrap;text-decoration:none;font-size:14px;color:var(--sub);padding:10px 2px}
+nav a.cta{color:#fff;background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px}
+/* hero */
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:160px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero{overflow:hidden;min-height:min(100svh,940px);padding-top:clamp(36px,5vw,64px)}
+.orb{position:absolute;border-radius:50%;filter:blur(44px);opacity:var(--glow);pointer-events:none}
+.o1{width:62vw;max-width:760px;aspect-ratio:1;left:8%;top:-6%;background:radial-gradient(circle at 45% 50%,var(--red) 0 30%,#f7735e 52%,transparent 72%)}
+.o2{width:56vw;max-width:700px;aspect-ratio:1;right:-14%;top:-18%;background:radial-gradient(circle,var(--sky) 0 34%,transparent 70%)}
+.o3{width:60vw;max-width:760px;aspect-ratio:1;right:-10%;top:42%;background:radial-gradient(circle,var(--org) 0 38%,#fbc35a 55%,transparent 72%)}
+@media (prefers-reduced-motion:no-preference){.orb{animation:drift 18s ease-in-out infinite alternate}.o2{animation-delay:-6s}.o3{animation-delay:-12s}@keyframes drift{to{transform:translate(2.5%,3%) scale(1.06)}}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px}
+.badge{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;padding:4px 22px;transform:skewX(-14deg);font-size:15px;letter-spacing:.08em}
+.badge span{display:inline-block;transform:skewX(14deg)}
+.pref{font-size:clamp(22px,3vw,30px);margin:28px 0 0}
+.hero h1{margin:0;line-height:1.08}
+.hero h1 .big{display:block;font-size:clamp(68px,13vw,148px);letter-spacing:.04em}
+.hero h1 .rule{display:block;font-size:clamp(20px,3vw,34px);font-weight:600;margin:.3em 0 .1em;letter-spacing:.12em}
+.hero h1 .pp{display:block;font-size:clamp(40px,7.4vw,84px)}
+.catch{border-left:2px solid var(--ink);padding-left:18px;font-size:clamp(18px,2.4vw,24px);line-height:1.7;margin:32px 0;letter-spacing:.08em}
+.date .y{font-size:clamp(20px,2.6vw,28px);font-weight:600;font-family:"Shippori Mincho B1",serif}
+.date .d{font-size:clamp(72px,12vw,128px);line-height:.95;font-family:"Shippori Mincho B1",serif;font-weight:800}
+.date .d small{font-size:.32em;margin-left:.15em}
+.date .t{font-size:clamp(24px,3.6vw,38px);font-family:"Shippori Mincho B1",serif;font-weight:600;white-space:nowrap}
+.place{margin-top:14px;font-size:17px}
+.vert{writing-mode:vertical-rl;font-size:clamp(20px,2.4vw,28px);letter-spacing:.3em;line-height:2;align-self:center;padding-top:30%;font-family:"Shippori Mincho B1",serif;font-weight:600;position:relative}
+.vert::after{content:"";position:absolute;left:50%;top:calc(100% + 24px);height:180px;border-left:1px solid var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;font:600 16px/1 "Noto Serif JP",serif;text-decoration:none;border:1.5px solid var(--ink);cursor:pointer;background:transparent;color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+/* purpose */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);counter-reset:p}
+.three div{border-top:1.5px solid var(--ink);padding-top:18px}
+.three h3{text-wrap:balance;font-size:22px;line-height:1.4;margin:0 0 .5em}
+.three p{margin:0;color:var(--sub)}
+/* outline */
+.out{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+dl.info{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);border-top:1px solid var(--line)}
+dl.info dt,dl.info dd{padding:14px 0;border-bottom:1px solid var(--line);margin:0}
+dl.info dt{font-weight:600;letter-spacing:.3em}
+dl.info dd strong{font-family:"Shippori Mincho B1",serif;font-size:20px}
+dl.info dd small{display:block;color:var(--sub);font-size:14px;line-height:1.7}
+.note{font-size:14px;color:var(--sub)}
+/* road */
+.road{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
+.road::before{content:"";position:absolute;left:8%;right:8%;top:27px;height:3px;background:linear-gradient(90deg,var(--red),var(--org),var(--sky))}
+.road li{text-align:center;position:relative;padding:0 8px}
+.road i{display:block;width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:var(--bg);border:3px solid var(--red);font:800 15px/50px "Shippori Mincho B1",serif;font-style:normal}
+.road li:nth-child(2) i{border-color:var(--org)}.road li:nth-child(3) i{border-color:var(--sky)}
+.road li.now i{background:var(--red);color:#fff}
+.road b{display:block;font-family:"Shippori Mincho B1",serif;font-size:clamp(22px,3vw,30px);white-space:nowrap}
+.road span{display:block;font-size:15px;color:var(--sub)}
+.about{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.about ul{margin:0;padding-left:1.2em}
+/* entrants */
+.ehead{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+.status{display:inline-block;border:1px solid var(--ink);padding:2px 12px;font-size:14px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:10px;backdrop-filter:blur(6px)}
+.card .who{display:flex;gap:14px;align-items:center}
+.card .ini{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:800 22px "Shippori Mincho B1",serif;color:#fff}
+.card .nm{font-family:"Shippori Mincho B1",serif;font-size:20px;line-height:1.3}
+.card .co{font-size:14px;color:var(--sub);line-height:1.5}
+.card h3{font-size:17px;line-height:1.55;margin:0;font-family:"Noto Serif JP",serif;font-weight:600}
+.card p{margin:0;font-size:14px;color:var(--sub);line-height:1.75}
+.card .ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:14px;padding-top:8px;border-top:1px solid var(--line)}
+.card .ft a{min-height:44px;display:inline-flex;align-items:center}
+.ppl{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.person{padding:0;overflow:hidden;gap:0}
+.person .ph{aspect-ratio:1;background:linear-gradient(135deg,var(--red),var(--org) 60%,var(--sky));display:grid;place-items:center;position:relative}
+.person .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.person .ph span{font:800 64px "Shippori Mincho B1",serif;color:#fff}
+.person .ph small{position:absolute;right:8px;bottom:6px;font-size:11px;color:#fff;text-shadow:0 0 4px #0008}
+.person .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.person .aw{align-self:flex-start;font-size:13px;line-height:1.4;padding:3px 10px;background:var(--ink);color:var(--bg)}
+.person .nm{font-size:24px}
+.person .ft{font-size:13px}
+.empty{padding:32px;border:1px dashed var(--line);text-align:center;color:var(--sub)}
+/* form */
+.formband{background:light-dark(#efe7da,#1c1814)}
+.fwrap{max-width:720px;margin:0 auto}
+form{display:grid;gap:22px}
+.f label,.f legend{display:block;font-weight:600;margin-bottom:6px}
+.req{color:var(--red);font-size:13px;margin-left:6px;white-space:nowrap}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:16px/1.5 "Noto Serif JP",serif;padding:12px 14px;min-height:48px;border:1px solid light-dark(#1a171455,#f1ebe155);border-radius:6px;background:var(--bg);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;margin:0;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{font-weight:400;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer;margin:0;background:var(--bg)}
+.opts label:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.opts input{accent-color:var(--red);width:18px;height:18px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.hint{font-size:13px;color:var(--sub);margin-top:4px}
+.err{color:var(--red);font-size:14px;margin-top:4px;display:none}
+.f.bad .err{display:block}.f.bad input,.f.bad select{border-color:var(--red)}
+.agree{font-size:14px;background:var(--bg);border:1px solid var(--line);padding:14px 16px;border-radius:6px}
+.done{display:none;text-align:center;padding:40px 20px;border:1.5px solid var(--ink);background:var(--bg)}
+.done h3{font-size:28px;margin:0 0 .4em}
+.msg{font-size:14px;color:var(--sub);text-align:center}
+footer{padding:40px max(5vw,18px) 56px;border-top:1px solid var(--line);font-size:14px}
+footer .wrap{display:grid;gap:6px}
+footer .k{display:inline-block;width:3em;color:var(--sub)}
+@media(max-width:860px){.out,.about{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.vert{writing-mode:horizontal-tb;padding:0;letter-spacing:.12em;font-size:18px}.vert::after{display:none}.two{grid-template-columns:minmax(0,1fr)}.road{grid-template-columns:minmax(0,1fr);gap:22px}.road::before{left:27px;right:auto;top:10px;bottom:10px;width:3px;height:auto;background:linear-gradient(var(--red),var(--org),var(--sky))}.road li{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:16px;text-align:left;padding:0}.road i{grid-row:span 3;margin:0}dl.info{grid-template-columns:5.2em minmax(0,1fr)}nav a:not(.cta){display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="ページ内"><div class="wrap">
+  <b>愛知県 壮行会</b>
+  <a href="#purpose">開催の目的</a><a href="#outline">開催概要</a><a href="#road">本番への道</a><a href="#atotsugi">出場者</a><a href="#judges">審査員</a>
+  <a class="cta" href="#entry">参加申込</a>
+</div></nav>
+
+<header class="band hero">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div class="wrap">
+    <div>
+      <div class="badge"><span>中小企業庁公認</span></div>
+      <p class="pref min">愛知県</p>
+      <h1><span class="big">壮行会</span><span class="rule">― アトツギ甲子園 ―</span><span class="pp">プレピッチ大会</span></h1>
+      <p class="catch min">本番と同じ4分ピッチで、<br>愛知から全国へ。</p>
+      <div class="date">
+        <div class="y">2027</div>
+        <div class="d">1.18<small>月</small></div>
+        <div class="t">19:00 ― 21:00</div>
+      </div>
+      <p class="place">会場｜デロイト トーマツ 名古屋事務所（JPタワー名古屋 37階）<br>参加費｜無料（終了後の懇親会のみ別会費）</p>
+      <div class="btns"><a class="btn solid" href="#entry">参加を申し込む</a><a class="btn" href="#atotsugi">出場者を見る</a></div>
+    </div>
+    <p class="vert" aria-hidden="true">愛知のアトツギが、<br>全国の舞台に挑む。</p>
+  </div>
+</header>
+
+<section class="band" id="purpose"><div class="wrap">
+  <h2>本番の10日前に、<br>愛知でいちど「本番」を。</h2>
+  <p class="lead">2027年1月28日、アトツギ甲子園 中部ブロック大会が名古屋・栄で開かれます。この壮行会は、愛知県から地方大会に挑むアトツギが、本番とまったく同じ4分間のピッチを披露し、地域の仲間から最後の後押しを受けるための場です。</p>
+  <div class="three">
+    <div><h3>本番と同じ4分で、仕上げる</h3><p>持ち時間も進行も本番どおり。観客の前で話し切る経験と、会場から返ってくる反応が、残り10日の磨き込みの材料になります。</p></div>
+    <div><h3>愛知のアトツギを、地域で送り出す</h3><p>家業の経営資源を生かして新しい事業に挑む後継者たち。その挑戦を、同じ地域で事業を営む人たちが直接聞き、声をかけて送り出します。</p></div>
+    <div><h3>次の挑戦者と応援者がつながる</h3><p>来年挑戦したい後継予定者、支援機関・金融機関、行政、先輩経営者。ピッチの後は壮行会（懇親会）で、愛知のアトツギを支える輪を広げます。</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="outline" style="padding-top:0"><div class="wrap out">
+  <div>
+    <h2>開催概要</h2>
+    <dl class="info">
+      <dt>日時</dt><dd><strong>2027年1月18日（月）19:00〜21:00</strong></dd>
+      <dt>会場</dt><dd><strong>デロイト トーマツ 名古屋事務所</strong><small>〒450-6337 愛知県名古屋市中村区名駅1-1-1<br>JPタワー名古屋（37階）セミナールーム D<br><a href="https://www.google.com/maps/search/?api=1&query=JP%E3%82%BF%E3%83%AF%E3%83%BC%E5%90%8D%E5%8F%A4%E5%B1%8B" rel="noopener">地図を開く</a></small></dd>
+      <dt>参加費</dt><dd>無料<small>終了後の懇親会のみ別会費</small></dd>
+      <dt>内容</dt><dd>本番と同じ4分ピッチ ＋ 壮行会</dd>
+      <dt>主催</dt><dd>愛知県アトツギ甲子園アンバサダー　中村 慎吾</dd>
+      <dt>後援</dt><dd>愛知県、東京海上日動火災保険株式会社</dd>
+    </dl>
+  </div>
+  <div>
+    <h2>こんな方に</h2>
+    <ul style="margin:0;padding-left:1.2em">
+      <li>愛知のアトツギの挑戦を、生で聞いて応援したい方</li>
+      <li>家業を継ぐ予定で、来年のアトツギ甲子園への挑戦を考えている方</li>
+      <li>後継者支援に関わる支援機関・金融機関・士業・行政の方</li>
+      <li>地域の新しい事業や企業と出会いたい経営者の方</li>
+    </ul>
+    <p class="note" style="margin-top:20px">会場はオフィスビル内のため、事前申込制です。お申込みいただいた方に当日のご案内をお送りします。</p>
+    <a class="btn solid" href="#entry" style="margin-top:8px">参加を申し込む</a>
+  </div>
+</div></section>
+
+<section class="band" id="road" style="padding-top:0"><div class="wrap">
+  <h2>本番への道</h2>
+  <ol class="road">
+    <li class="now"><i>壮</i><b>1.18（月）</b><span>愛知県 壮行会<br>プレピッチ大会（名古屋駅）</span></li>
+    <li><i>地</i><b>1.28（木）</b><span>中部ブロック大会<br>中日ホール＆カンファレンス（栄）</span></li>
+    <li><i>決</i><b>2.26（金）</b><span>第7回 アトツギ甲子園<br>決勝大会</span></li>
+  </ol>
+  <div class="about">
+    <div>
+      <h3 style="font-size:24px;margin:0 0 .5em">アトツギ甲子園とは</h3>
+      <p style="margin:0">中小企業庁が主催する、全国の中小企業・小規模事業者の後継予定者が、既存の経営資源を生かした新規事業アイデアを競うピッチイベントです。書類審査を通過した地方大会出場者のうち、各ブロックの上位入賞者が決勝大会に挑みます。</p>
+    </div>
+    <div>
+      <ul>
+        <li>挑戦資格は、39歳以下の中小企業・小規模事業者の後継予定者であること</li>
+        <li>ファイナリストには経済産業大臣賞をはじめとする表彰</li>
+        <li>地方大会出場者以上には各種補助金の加点・優遇措置など</li>
+      </ul>
+      <p class="note">出典：<a href="https://atotsugi-koshien.go.jp/about" rel="noopener">アトツギ甲子園 公式サイト「開催概要」</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="atotsugi" style="padding-top:0"><div class="wrap">
+  <div class="ehead">
+    <div><span class="status" id="eStatus">プレピッチ出場者</span><h2 id="eTitle" style="margin:0">1月18日に登壇するアトツギ</h2></div>
+    <p class="note" id="eUpdated" style="margin:0"></p>
+  </div>
+  <p class="lead" id="eLead" style="margin-top:12px">中部ブロック大会に出場する、愛知県のアトツギが登壇します。</p>
+  <div class="grid ppl" id="eGrid"></div>
+</div></section>
+
+<section class="band" id="judges" style="padding-top:0"><div class="wrap">
+  <span class="status">審査員</span>
+  <h2>本番の目線で、背中を押す4人</h2>
+  <p class="lead">アトツギ甲子園の舞台に立ち、入賞を果たした愛知・岐阜の先輩アトツギ3名と、企業のブランディングを支える経営者が、本番と同じ目線でピッチを講評します。</p>
+  <div class="grid ppl" id="jGrid"></div>
+</div></section>
+
+<section class="band formband" id="entry"><div class="fwrap">
+  <h2>参加申込</h2>
+  <p class="lead" style="margin-bottom:28px">必要事項をご入力のうえ送信してください。<span class="req" style="margin:0">必須</span>の項目は入力が必要です。</p>
+  <form id="f" novalidate>
+    <div class="two">
+      <div class="f"><label for="name">お名前<span class="req">必須</span></label><input id="name" name="name" type="text" autocomplete="name" required><div class="err">お名前を入力してください</div></div>
+      <div class="f"><label for="kana">ふりがな</label><input id="kana" name="kana" type="text"></div>
+    </div>
+    <div class="two">
+      <div class="f"><label for="company">会社・団体名</label><input id="company" name="company" type="text" autocomplete="organization"></div>
+      <div class="f"><label for="title">役職</label><input id="title" name="title" type="text" autocomplete="organization-title"></div>
+    </div>
+    <div class="two">
+      <div class="f"><label for="email">メールアドレス<span class="req">必須</span></label><input id="email" name="email" type="email" autocomplete="email" required><div class="err">正しいメールアドレスを入力してください</div></div>
+      <div class="f"><label for="tel">電話番号</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="f"><label for="category">ご所属の区分<span class="req">必須</span></label>
+      <select id="category" name="category" required><option value="">選択してください</option><option>後継者・後継予定者（アトツギ）</option><option>経営者</option><option>支援機関・金融機関・士業</option><option>行政・自治体</option><option>学生</option><option>メディア</option><option>その他</option></select>
+      <div class="err">区分を選択してください</div></div>
+    <fieldset class="f" id="partyF"><legend>終了後の懇親会（別会費）<span class="req">必須</span></legend>
+      <div class="opts"><label><input type="radio" name="party" value="参加する">参加する</label><label><input type="radio" name="party" value="参加しない">参加しない</label><label><input type="radio" name="party" value="未定">未定</label></div>
+      <div class="err">懇親会のご出欠を選択してください</div></fieldset>
+    <fieldset class="f"><legend>来年に向けて、関心のあるもの（複数可）</legend>
+      <div class="opts"><label><input type="checkbox" name="future" value="第8回へのエントリーを検討したい">第8回へのエントリーを検討したい</label><label><input type="checkbox" name="future" value="身近なアトツギを紹介・推薦したい">身近なアトツギを紹介・推薦したい</label><label><input type="checkbox" name="future" value="支援・協賛で関わりたい">支援・協賛で関わりたい</label><label><input type="checkbox" name="future" value="愛知のアトツギ関連の案内を受け取りたい">関連イベントの案内を受け取りたい</label></div>
+      <p class="hint">愛知県アトツギ甲子園アンバサダーより、次回大会や関連イベントのご案内をお送りする際の参考にします。</p></fieldset>
+    <div class="f"><label for="source">この会を知ったきっかけ</label>
+      <select id="source" name="source"><option value="">選択してください</option><option>主催者・出場者からの紹介</option><option>SNS</option><option>チラシ</option><option>支援機関・金融機関からの案内</option><option>その他</option></select></div>
+    <div class="f"><label for="message">出場者への応援メッセージ・ご質問</label><textarea id="message" name="message" placeholder="当日、出場者へお渡しすることがあります"></textarea></div>
+    <div class="f agree" id="agreeF"><div class="opts"><label style="border:0;padding:0"><input type="checkbox" id="agree" name="agree" value="同意する">個人情報の取り扱いに同意します<span class="req">必須</span></label></div>
+      <p class="hint" style="margin:6px 0 0">ご入力いただいた情報は、本イベントの運営・当日のご案内、および愛知県アトツギ甲子園アンバサダーからの関連イベントのご案内にのみ利用し、ご本人の同意なく第三者に提供することはありません。</p>
+      <div class="err">同意のうえ送信してください</div></div>
+    <button class="btn solid" type="submit" id="sbtn" style="width:100%;font-size:17px">この内容で申し込む</button>
+    <p class="msg" id="fmsg" role="status"></p>
+  </form>
+  <div class="done" id="done" role="status" tabindex="-1"><h3>お申込みありがとうございます</h3><p style="margin:0">1月18日（月）19:00、JPタワー名古屋でお待ちしています。<br>当日のご案内は、ご登録のメールアドレスへお送りします。</p></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><span class="k">主催</span>愛知県アトツギ甲子園アンバサダー　中村 慎吾</div>
+  <div><span class="k">後援</span>愛知県、東京海上日動火災保険株式会社</div>
+  <div class="note" style="margin-top:10px">アトツギ甲子園の大会情報・出場者情報は <a href="https://atotsugi-koshien.go.jp/" rel="noopener">公式サイト</a> をご覧ください。</div>
+</div></footer>
+
+<script id="entrants-data" type="application/json">/*ENTRANTS_JSON*/</script>
+<script>
+{
+  /* 申込の送信先：Google Apps Script のウェブアプリURLを設定（gas/Code.gs 参照） */
+  const FORM_ENDPOINT = "/*FORM_ENDPOINT*/";
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  let data = {entrants:[]};
+  try { data = JSON.parse(document.getElementById("entrants-data").textContent); } catch(e) {}
+  const httpsUrl = u => /^https:\/\//.test(u || "") ? u : "";
+  const imgUrl = u => /^data:image\/(jpeg|png|webp);base64,/.test(u || "") ? u : "";
+  const nl = t => esc(t).replace(/\n/g, "<br>");
+  const person = (p, i, kind) => {
+    const img = imgUrl(p.photo), src = httpsUrl(p.url || (p.sources || [])[0]);
+    return `<article class="card person">
+      <div class="ph">${img ? `<img src="${img}" alt="${esc(p.name)}さん" loading="lazy">` : `<span aria-hidden="true">${esc((p.name||"").charAt(0))}</span>`}${img && p.photo_credit ? `<small>写真：${esc(p.photo_credit)}</small>` : ""}</div>
+      <div class="bd">
+        ${p.badge ? `<span class="aw">${esc(p.badge)}</span>` : ""}
+        <div class="nm">${esc(p.name)}</div>
+        <div class="co">${esc(p.company)}${p.role ? `<br>${esc(p.role)}` : ""}${p.area ? `<span style="display:block;margin-top:2px">${esc(p.area)}</span>` : ""}</div>
+        ${p.theme ? `<h3>${esc(p.theme)}</h3>` : ""}
+        <p>${nl(p.profile || p.message || p.excerpt)}</p>
+        ${src ? `<div class="ft"><a href="${esc(src)}" rel="noopener">${kind === "j" ? "出典を見る" : "公式サイトで応援する"}</a></div>` : ""}
+      </div></article>`;
+  };
+  const fin = data.finalists || [];
+  if (data.fetched_at && fin.length) {
+    const d = new Date(data.fetched_at);
+    document.getElementById("eUpdated").textContent = isNaN(d) ? "" : `最終更新 ${d.getFullYear()}年${d.getMonth()+1}月${d.getDate()}日（公式サイトより）`;
+  }
+  document.getElementById("eGrid").innerHTML = fin.length ? fin.map((p,i) => person(p,i,"e")).join("")
+    : `<div class="empty" style="grid-column:1/-1">愛知県の地方大会（中部ブロック大会）出場者は、12月中旬ごろ公式に発表される予定です。<br>発表され次第、このページで登壇者としてご紹介します。<br><a href="https://atotsugi-koshien.go.jp/entrant" rel="noopener">第7回エントリー者一覧（公式サイト）</a></div>`;
+  document.getElementById("jGrid").innerHTML = (data.judges || []).map((p,i) => person(p,i,"j")).join("");
+
+  const $ = id => document.getElementById(id);
+  const f = $("f");
+  const check = () => {
+    let ok = true;
+    const mark = (el, bad) => { el.classList.toggle("bad", bad); if (bad) ok = false; };
+    mark($("name").closest(".f"), !$("name").value.trim());
+    mark($("email").closest(".f"), !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($("email").value.trim()));
+    mark($("category").closest(".f"), !$("category").value);
+    mark(document.getElementById("partyF"), !f.querySelector("input[name=party]:checked"));
+    mark(document.getElementById("agreeF"), !$("agree").checked);
+    return ok;
+  };
+  f.addEventListener("input", e => { const b = e.target.closest(".f.bad"); if (b) check(); });
+  f.addEventListener("submit", async ev => {
+    ev.preventDefault();
+    const msg = document.getElementById("fmsg");
+    if (!check()) { msg.textContent = "未入力の必須項目があります。"; f.querySelector(".bad input,.bad select")?.focus(); return; }
+    const fd = new FormData(f);
+    const body = new URLSearchParams();
+    for (const k of ["name","kana","company","title","email","tel","category","party","source","message"]) body.append(k, (fd.get(k)||"").toString().trim());
+    body.append("future", fd.getAll("future").join(" / "));
+    body.append("agree", $("agree").checked ? "同意" : "");
+    body.append("page", location.href.split("#")[0]);
+    if (!/^https:\/\/script\.google\.com\//.test(FORM_ENDPOINT)) {
+      msg.textContent = "このページは確認用プレビューのため、送信はされません（公開版で受付します）。"; return;
+    }
+    const btn = document.getElementById("sbtn"); btn.disabled = true; btn.textContent = "送信中…";
+    try {
+      await fetch(FORM_ENDPOINT, {method:"POST", mode:"no-cors", body});
+      f.style.display = "none"; const d = document.getElementById("done"); d.style.display = "block"; d.focus();
+    } catch (e) {
+      msg.textContent = "送信できませんでした。通信環境をご確認のうえ、もう一度お試しください。";
+      btn.disabled = false; btn.textContent = "この内容で申し込む";
+    }
+  });
+}
+</script>
+</body>
+</html>

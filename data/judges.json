@@ -1,0 +1,86 @@
+{
+ "note": "プロフィールは公開情報から作成。掲載前にご本人確認を推奨。",
+ "judges": [
+  {
+   "id": "kumada",
+   "name": "熊田 征純",
+   "kana": "くまだ まさずみ",
+   "company": "ニッケンかみそり株式会社",
+   "role": "常務取締役",
+   "area": "岐阜県関市",
+   "badge": "第5回 アトツギ甲子園 優秀賞",
+   "profile": "1946年創業のカミソリ・刃物メーカーの後継者。海外営業の経験を生かし、農家からの相談をきっかけに開発した電動式ぶどう巻つる処理機を、全国のワイナリーへ自ら電話をかけて広め、発売から2年半で累計1,000台のヒット商品に育てた。第5回アトツギ甲子園では「ニッチな発想で世界へ　老舗かみそり会社の新たな挑戦」で優秀賞を受賞。",
+   "photo": "photos/kumada.jpg",
+   "crop": [
+    103,
+    0,
+    760
+   ],
+   "photo_credit": "アトツギ甲子園 公式サイト",
+   "sources": [
+    "https://atotsugi-koshien.go.jp/past_finalist/past-finalist-3810/",
+    "https://www.chubu.meti.go.jp/c31seizo/jirei/2025fy/pdf/15_nikkenkamisori.pdf"
+   ]
+  },
+  {
+   "id": "omori",
+   "name": "大森 玲弥",
+   "kana": "",
+   "company": "株式会社岡崎竜城スイミングクラブ",
+   "role": "取締役",
+   "area": "愛知県岡崎市",
+   "badge": "第5回 アトツギ甲子園 優秀賞",
+   "profile": "着衣泳を30年以上にわたり通常カリキュラムに取り入れてきた、岡崎市のスイミングクラブの後継者。その水難教育を、特別支援教育を含む学校水泳へ広げる構想「すべての子どもに可能性を　特別支援教育に学校水泳の新提案」で、第5回アトツギ甲子園の優秀賞を受賞した。",
+   "photo": "photos/omori.jpg",
+   "crop": [
+    181,
+    0,
+    760
+   ],
+   "photo_credit": "アトツギ甲子園 公式サイト",
+   "sources": [
+    "https://atotsugi-koshien.go.jp/past_finalist/past-finalist-3804/",
+    "https://www.tatsuki-sc.jp/"
+   ]
+  },
+  {
+   "id": "inagaki",
+   "name": "稲垣 遼太",
+   "kana": "",
+   "company": "有限会社稲垣石材店",
+   "role": "4代目",
+   "area": "愛知県岡崎市",
+   "badge": "第6回 アトツギ甲子園 優秀賞",
+   "profile": "石の本場・岡崎の石材店の4代目。2016年に家業へ戻り、墓石づくりで生まれる端材に着目して石の器ブランド「INASE」を立ち上げた。第3回・第4回とファイナリストとして挑み続け、第6回で「石の価値をすべての人に届ける 石屋の挑戦」により優秀賞を受賞。",
+   "photo": "photos/inagaki.jpg",
+   "crop": [
+    480,
+    0,
+    640
+   ],
+   "photo_credit": "アトツギ甲子園 公式サイト",
+   "sources": [
+    "https://atotsugi-koshien.go.jp/past_finalist/past_finalist-6882/",
+    "https://forbesjapan.com/articles/detail/97507",
+    "https://www.stone-world.co.jp/"
+   ]
+  },
+  {
+   "id": "eguchi",
+   "name": "江口 伸行",
+   "kana": "えぐち のぶゆき",
+   "company": "株式会社エスケイワード",
+   "role": "取締役COO",
+   "area": "名古屋市東区",
+   "badge": "",
+   "profile": "1963年創業、名古屋を拠点に企業のブランディング・Web・多言語コミュニケーションを支援するエスケイワードで、2008年に新卒入社。Webディレクターとして多数のサイトリニューアルに携わった後、グローバル・多言語部門の事業責任者として事業再生に取り組む。2022年に執行役員、2024年から取締役COOとして事業全体を統括。企業の変革期のリブランディングを得意とする。",
+   "photo": "",
+   "crop": null,
+   "photo_credit": "",
+   "sources": [
+    "https://www.skword.co.jp/news/2024/post_2.html",
+    "https://www.skword.co.jp/about/company/"
+   ]
+  }
+ ]
+}

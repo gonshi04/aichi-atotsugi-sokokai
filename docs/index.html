@@ -283,7 +283,7 @@ footer .k{display:inline-block;width:3em;color:var(--sub)}
 <script>
 {
   /* 申込の送信先：Google Apps Script のウェブアプリURLを設定（gas/Code.gs 参照） */
-  const FORM_ENDPOINT = "";
+  const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycby7qzN2Z8YKXpQhUjo9g0Lr3icMiIgZw1f6VFhrAhn58E4uyzrueDTa6sD3tiz9Nh7bcw/exec";
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let data = {entrants:[]};
   try { data = JSON.parse(document.getElementById("entrants-data").textContent); } catch(e) {}
